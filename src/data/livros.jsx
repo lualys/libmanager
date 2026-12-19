@@ -6,7 +6,8 @@ const livros = [
     categoria: "Fantasia",
     ano: 1943,
     capa: "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
-    disponivel: true
+    disponivel: true,
+    sinopse: "Um pequeno príncipe viaja por diferentes planetas e descobre importantes lições sobre amizade, amor e a vida.",
   },
   {
     id: 2,
@@ -14,8 +15,9 @@ const livros = [
     autor: "Machado de Assis",
     categoria: "Clássico",
     ano: 1899,
-    capa: "https://covers.openlibrary.org/b/isbn/9788535910663-L.jpg",
-    disponivel: true
+   capa: "/capas/dom-casmurro.jpg",
+    disponivel: true,
+    sinopse: "Bentinho relembra sua juventude e seu relacionamento com Capitu, em uma narrativa marcada pelo ciúme, pela memória e pela dúvida.",
   },
   {
     id: 3,
@@ -24,7 +26,8 @@ const livros = [
     categoria: "Distopia",
     ano: 1949,
     capa: "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
-    disponivel: false
+    disponivel: false,
+    sinopse: "Em uma sociedade controlada por um governo totalitário, Winston Smith tenta preservar sua liberdade de pensamento.",
   },
   {
     id: 4,
@@ -33,7 +36,8 @@ const livros = [
     categoria: "Romance",
     ano: 1813,
     capa: "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
-    disponivel: true
+    disponivel: true,
+    sinopse: "Elizabeth Bennet enfrenta convenções sociais e seus próprios preconceitos ao conhecer o reservado senhor Darcy.",
   },
   {
     id: 5,
@@ -42,7 +46,8 @@ const livros = [
     categoria: "Fantasia",
     ano: 1937,
     capa: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
-    disponivel: true
+    disponivel: true,
+    sinopse: "Bilbo Bolseiro embarca em uma aventura inesperada ao lado de anões e do mago Gandalf.",
   },
   {
     id: 6,
@@ -51,7 +56,8 @@ const livros = [
     categoria: "Distopia",
     ano: 1945,
     capa: "https://covers.openlibrary.org/b/isbn/9780451526342-L.jpg",
-    disponivel: true
+    disponivel: true,
+    sinopse: "Animais de uma fazenda se rebelam contra seus donos, mas acabam enfrentando novas formas de opressão.",
   },
   {
     id: 7,
@@ -60,7 +66,8 @@ const livros = [
     categoria: "Ficção",
     ano: 1988,
     capa: "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
-    disponivel: false
+    disponivel: false,
+    sinopse: "Um jovem pastor parte em busca de um tesouro e encontra ensinamentos sobre sonhos, escolhas e propósito.",
   },
   {
     id: 8,
@@ -69,8 +76,9 @@ const livros = [
     categoria: "Clássico",
     ano: 1915,
     capa: "https://covers.openlibrary.org/b/isbn/9780553213690-L.jpg",
-    disponivel: true
-  }
+    disponivel: true,
+    sinopse: "Gregor Samsa desperta transformado em uma criatura monstruosa e passa a enfrentar o isolamento e a rejeição familiar.",
+  },
 ];
 
 export default livros;
